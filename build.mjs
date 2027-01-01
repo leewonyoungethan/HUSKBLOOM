@@ -9,5 +9,6 @@ const js = r.outputFiles[0].text.replaceAll('</script', '<\\/script');
 const html = readFileSync(here + 'src/index.html', 'utf8').replace('/*CSS*/', () => css).replace('/*JS*/', () => js);
 mkdirSync(here + 'dist', { recursive: true });
 writeFileSync(here + 'dist/index.html', html);
+writeFileSync(here + 'index.html', html); // the same file at the root, committed, is what GitHub Pages serves
 console.log('dist/index.html', (html.length / 1024).toFixed(0) + ' KB');
 if (process.argv.includes('--serve')) createServer((_, res) => { res.setHeader('content-type', 'text/html; charset=utf-8'); res.end(readFileSync(here + 'dist/index.html')); }).listen(5173, () => console.log('http://localhost:5173'));

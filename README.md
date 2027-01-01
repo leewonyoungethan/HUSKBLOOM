@@ -6,6 +6,10 @@
 
 ## 바로 해 보기
 
+**[브라우저에서 플레이](https://leewonyoungethan.github.io/HUSKBLOOM/)**
+
+직접 빌드하려면:
+
 ```bash
 npm install
 ```
@@ -14,7 +18,7 @@ npm install
 npm run build
 ```
 
-그다음 `dist/index.html`을 브라우저로 연다. 파일 하나에 다 들어 있다. 데스크톱 앱으로 열려면:
+그다음 `dist/index.html`을 브라우저로 연다. 파일 하나에 다 들어 있다. 맨 위의 `index.html`은 같은 파일이고, 커밋하면 위 링크의 게임이 바뀐다. 데스크톱 앱으로 열려면:
 
 ```bash
 npm run desktop
